@@ -18,10 +18,13 @@ Dependencies are locked with the `Cargo.lock` the first time we build. If we nee
 
 # Specific concepts
 
+A cheatsheet on rust is available at [https://cheats.rs/](https://cheats.rs/).
+
 - shadowing : be carful, redeclaring a variable in a curly brace will redefine it only locally. When we exit the scope of that context, the variables recover their previous values.
 - immutable by default ; adds mut
 - auto type inference; can typehint the variable with `fn toto(x: i32) -> i32`; `let x = "toto";`
 - the last statement of a function can be a return ,remove the trailing `;`,
 - an expression can have a value , so we can : `let x = { let y = 3; y + 2}`
 - traits : 
+- macros vs functions : macros calls are suffixed with a `!` like in `println!(..)` which is a macro call. A function call would have been written `println()`.
  
